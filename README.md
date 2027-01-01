@@ -17,10 +17,10 @@
 
 | Statistic | Value |
 | --- | ---: |
-| Problems solved | **0** |
-| Primary language | **—** |
-| Current streak | **0 days** |
-| Longest streak | **0 days** |
+| Problems solved | **1** |
+| Primary language | **Java** |
+| Current streak | **1 days** |
+| Longest streak | **1 days** |
 
 </details>
 
@@ -30,7 +30,7 @@
 
 <table width="100%">
 <tr><th align="left">Platform</th><th align="right">Solved</th><th align="left">Share of solved</th><th align="left">Status</th><th align="left">Directory</th></tr>
-<tr><td><strong>LeetCode</strong></td><td align="right">0</td><td><code>░░░░░░░░░░</code> 0.0%</td><td><span>⚪ No solutions yet</span></td><td><a href="LeetCode/">LeetCode/ ↗</a></td></tr>
+<tr><td><strong>LeetCode</strong></td><td align="right">1</td><td><code>██████████</code> 100.0%</td><td><strong>🟢 Active</strong></td><td><a href="LeetCode/">LeetCode/ ↗</a></td></tr>
 <tr><td><strong>GeeksforGeeks</strong></td><td align="right">0</td><td><code>░░░░░░░░░░</code> 0.0%</td><td><span>⚪ No solutions yet</span></td><td><a href="GeeksforGeeks/">GeeksforGeeks/ ↗</a></td></tr>
 <tr><td><strong>CodeChef</strong></td><td align="right">0</td><td><code>░░░░░░░░░░</code> 0.0%</td><td><span>⚪ No solutions yet</span></td><td><a href="CodeChef/">CodeChef/ ↗</a></td></tr>
 <tr><td><strong>HackerRank</strong></td><td align="right">0</td><td><code>░░░░░░░░░░</code> 0.0%</td><td><span>⚪ No solutions yet</span></td><td><a href="HackerRank/">HackerRank/ ↗</a></td></tr>
@@ -52,15 +52,17 @@
 <tr><td>🟢 Easy</td><td align="right"><strong>0</strong></td><td align="right">0.0%</td></tr>
 <tr><td>🟡 Medium</td><td align="right"><strong>0</strong></td><td align="right">0.0%</td></tr>
 <tr><td>🔴 Hard</td><td align="right"><strong>0</strong></td><td align="right">0.0%</td></tr>
-<tr><td>⚪ Unknown</td><td align="right"><strong>0</strong></td><td align="right">0.0%</td></tr>
-<tr><td><strong>🏆 Total</strong></td><td align="right"><strong>0</strong></td><td align="right"><strong>0.0%</strong></td></tr>
+<tr><td>⚪ Unknown</td><td align="right"><strong>1</strong></td><td align="right">100.0%</td></tr>
+<tr><td><strong>🏆 Total</strong></td><td align="right"><strong>1</strong></td><td align="right"><strong>100.0%</strong></td></tr>
 </table>
 
 <table width="100%">
 <tr><th align="left">Language</th><th align="right">Problems</th><th align="right">Ratio</th><th align="left">Progress</th></tr>
-<tr><td>—</td><td align="right">0</td><td align="right">0.0%</td><td>—</td></tr>
+<tr><td><strong>Java</strong></td><td align="right">1</td><td align="right">100.0%</td><td>`██████`</td></tr>
 </table>
 </details>
+
+<p align="center"><sub>1 historical problem(s) do not have recorded difficulty information.</sub></p>
 
 
 ---
@@ -73,13 +75,13 @@
 
 | Statistic | Value |
 | --- | ---: |
-| Active coding days (last 12 months) | **0** |
-| Current coding streak | **0 days** |
-| Longest coding streak | **0 days** |
+| Active coding days (last 12 months) | **1** |
+| Current coding streak | **1 days** |
+| Longest coding streak | **1 days** |
 
 </details>
 
-<p align="center">Counts unique problems with recorded acceptance dates across supported platforms. Calendar time zone: UTC. Streaks use all recorded dates.</p>
+<p align="center">Counts unique problems with recorded acceptance dates across supported platforms. Calendar time zone: Asia/Calcutta. Streaks use all recorded dates.</p>
 
 ---
 
@@ -88,8 +90,8 @@
 
 | Milestone | Status |
 | ---: | :--- |
-| 1 | 🎯 Next |
-| 10 | 🔒 Upcoming |
+| 1 | ✅ Solved |
+| 10 | 🎯 Next |
 | 25 | 🔒 Upcoming |
 | 50 | 🔒 Upcoming |
 | 100 | 🔒 Upcoming |
@@ -100,7 +102,7 @@
 | 5,000 | 🔒 Upcoming |
 | 10,000 | 🔒 Upcoming |
 
-Next milestone: **1 problems** — 1 remaining.
+Next milestone: **10 problems** — 9 remaining.
 
 </details>
 
@@ -108,13 +110,50 @@ Next milestone: **1 problems** — 1 remaining.
 
 <h3>⚡ Recently Solved</h3>
 
-<p>No accepted solutions synced yet.</p>
+<table width="100%">
+<tr><th>#</th><th align="left">Problem</th><th>Platform</th><th>Difficulty</th><th>Language</th><th>Solved on</th><th>Solution</th></tr>
+<tr><td align="center">1</td><td><a href="https://leetcode.com/problems/first-bad-version/">first bad version ↗</a></td><td><kbd>🟠 LeetCode</kbd></td><td align="center"><kbd>⚪ Unknown</kbd></td><td><kbd>☕ Java</kbd></td><td>02 Jan 2027</td><td><a href="LeetCode/first-bad-version/first-bad-version.java">View code ↗</a></td></tr>
+</table>
 
 ---
 
-<h3>📚 Solved Problems Catalog <code>0 Problems</code></h3>
+<h3>📚 Solved Problems Catalog <code>1 Problems</code></h3>
 
 <p>Explore my coding solutions across platforms, languages and difficulty levels.</p>
+
+<h4 align="center">Smart Problem Search</h4>
+
+<p align="center">Expand the complete catalog and use <kbd>Ctrl + F</kbd> (Windows/Linux) or <kbd>Cmd + F</kbd> (Mac) to find a problem by name or number.</p>
+
+<div align="center">
+<table align="center">
+<tr><td align="center">
+
+<details>
+<summary align="center">Browse by language</summary>
+
+<div align="center">
+<table align="center">
+<tr><td align="center">
+
+<details>
+<summary align="center">☕ Java (1)</summary>
+
+| Solution | Platform |
+| :--- | :---: |
+| [first bad version](LeetCode/first-bad-version/first-bad-version.java) | LeetCode |
+
+</details>
+
+</td></tr>
+</table>
+</div>
+
+</details>
+
+</td></tr>
+</table>
+</div>
 
 <div align="center">
 <table align="center">
@@ -129,7 +168,9 @@ Next milestone: **1 problems** — 1 remaining.
 
 #### 🟠 [LeetCode](LeetCode/)
 
-No solved problems recorded for this platform yet. Browse the [LeetCode directory](LeetCode/) when solutions are added.
+| Problem | Solution |
+| --- | --- |
+| [first bad version](https://leetcode.com/problems/first-bad-version/) | [Java](LeetCode/first-bad-version/first-bad-version.java) |
 
 </td>
 <td valign="top">
@@ -167,9 +208,19 @@ No solved problems recorded for this platform yet. Browse the [HackerRank direct
 <tr><td align="center">
 
 <details>
-<summary align="center">View All 0 Solved Problems</summary>
+<summary align="center">View All 1 Solved Problems</summary>
 
-No problems synced yet.
+<table align="center">
+<tr>
+<td valign="top">
+
+| # | Problem | Platform | Difficulty | Language | Solved on | Solution | Tags |
+| ---: | --- | --- | --- | --- | --- | --- | --- |
+| 1 | [first bad version](https://leetcode.com/problems/first-bad-version/) | LeetCode | <kbd>⚪ Unknown</kbd> | Java | 02 Jan 2027 | [Java](LeetCode/first-bad-version/first-bad-version.java) | — |
+
+</td>
+</tr>
+</table>
 
 </details>
 
