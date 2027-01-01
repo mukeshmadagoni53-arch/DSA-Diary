@@ -5,17 +5,17 @@
   "brandingTemplateVersion": 1,
   "repository": "mukeshmadagoni53-arch/DSA-Journey",
   "account": "mukeshmadagoni53-arch",
-  "uniqueProblems": 1,
+  "uniqueProblems": 2,
   "difficulty": {
     "easy": 0,
     "hard": 0,
-    "medium": 0,
+    "medium": 1,
     "unknown": 1
   },
   "languages": {
-    "Java": 1
+    "Java": 2
   },
   "platforms": {
-    "leetcode": 1
+    "leetcode": 2
   }
 }
