@@ -17,7 +17,7 @@
 
 | Statistic | Value |
 | --- | ---: |
-| Problems solved | **2** |
+| Problems solved | **3** |
 | Primary language | **Java** |
 | Current streak | **1 days** |
 | Longest streak | **1 days** |
@@ -30,7 +30,7 @@
 
 <table width="100%">
 <tr><th align="left">Platform</th><th align="right">Solved</th><th align="left">Share of solved</th><th align="left">Status</th><th align="left">Directory</th></tr>
-<tr><td><strong>LeetCode</strong></td><td align="right">2</td><td><code>██████████</code> 100.0%</td><td><strong>🟢 Active</strong></td><td><a href="LeetCode/">LeetCode/ ↗</a></td></tr>
+<tr><td><strong>LeetCode</strong></td><td align="right">3</td><td><code>██████████</code> 100.0%</td><td><strong>🟢 Active</strong></td><td><a href="LeetCode/">LeetCode/ ↗</a></td></tr>
 <tr><td><strong>GeeksforGeeks</strong></td><td align="right">0</td><td><code>░░░░░░░░░░</code> 0.0%</td><td><span>⚪ No solutions yet</span></td><td><a href="GeeksforGeeks/">GeeksforGeeks/ ↗</a></td></tr>
 <tr><td><strong>CodeChef</strong></td><td align="right">0</td><td><code>░░░░░░░░░░</code> 0.0%</td><td><span>⚪ No solutions yet</span></td><td><a href="CodeChef/">CodeChef/ ↗</a></td></tr>
 <tr><td><strong>HackerRank</strong></td><td align="right">0</td><td><code>░░░░░░░░░░</code> 0.0%</td><td><span>⚪ No solutions yet</span></td><td><a href="HackerRank/">HackerRank/ ↗</a></td></tr>
@@ -49,16 +49,16 @@
 
 <table width="100%">
 <tr><th align="left">Difficulty</th><th align="right">Solved</th><th align="right">Ratio</th></tr>
-<tr><td>🟢 Easy</td><td align="right"><strong>0</strong></td><td align="right">0.0%</td></tr>
-<tr><td>🟡 Medium</td><td align="right"><strong>1</strong></td><td align="right">50.0%</td></tr>
+<tr><td>🟢 Easy</td><td align="right"><strong>1</strong></td><td align="right">33.3%</td></tr>
+<tr><td>🟡 Medium</td><td align="right"><strong>1</strong></td><td align="right">33.3%</td></tr>
 <tr><td>🔴 Hard</td><td align="right"><strong>0</strong></td><td align="right">0.0%</td></tr>
-<tr><td>⚪ Unknown</td><td align="right"><strong>1</strong></td><td align="right">50.0%</td></tr>
-<tr><td><strong>🏆 Total</strong></td><td align="right"><strong>2</strong></td><td align="right"><strong>100.0%</strong></td></tr>
+<tr><td>⚪ Unknown</td><td align="right"><strong>1</strong></td><td align="right">33.3%</td></tr>
+<tr><td><strong>🏆 Total</strong></td><td align="right"><strong>3</strong></td><td align="right"><strong>100.0%</strong></td></tr>
 </table>
 
 <table width="100%">
 <tr><th align="left">Language</th><th align="right">Problems</th><th align="right">Ratio</th><th align="left">Progress</th></tr>
-<tr><td><strong>Java</strong></td><td align="right">2</td><td align="right">100.0%</td><td>`██████`</td></tr>
+<tr><td><strong>Java</strong></td><td align="right">3</td><td align="right">100.0%</td><td>`██████`</td></tr>
 </table>
 </details>
 
@@ -102,7 +102,7 @@
 | 5,000 | 🔒 Upcoming |
 | 10,000 | 🔒 Upcoming |
 
-Next milestone: **10 problems** — 8 remaining.
+Next milestone: **10 problems** — 7 remaining.
 
 </details>
 
@@ -112,13 +112,14 @@ Next milestone: **10 problems** — 8 remaining.
 
 <table width="100%">
 <tr><th>#</th><th align="left">Problem</th><th>Platform</th><th>Difficulty</th><th>Language</th><th>Solved on</th><th>Solution</th></tr>
-<tr><td align="center">1</td><td><a href="https://leetcode.com/problems/largest-number/">179. Largest Number ↗</a></td><td><kbd>🟠 LeetCode</kbd></td><td align="center"><kbd>🟡 Medium</kbd></td><td><kbd>☕ Java</kbd></td><td>02 Jan 2027</td><td><a href="LeetCode/0179-largest-number/0179-largest-number.java">View code ↗</a></td></tr>
-<tr><td align="center">2</td><td><a href="https://leetcode.com/problems/first-bad-version/">first bad version ↗</a></td><td><kbd>🟠 LeetCode</kbd></td><td align="center"><kbd>⚪ Unknown</kbd></td><td><kbd>☕ Java</kbd></td><td>02 Jan 2027</td><td><a href="LeetCode/first-bad-version/first-bad-version.java">View code ↗</a></td></tr>
+<tr><td align="center">1</td><td><a href="https://leetcode.com/problems/second-largest-digit-in-a-string/">1796. Second Largest Digit in a String ↗</a></td><td><kbd>🟠 LeetCode</kbd></td><td align="center"><kbd>🟢 Easy</kbd></td><td><kbd>☕ Java</kbd></td><td>02 Jan 2027</td><td><a href="LeetCode/1796-second-largest-digit-in-a-string/1796-second-largest-digit-in-a-string.java">View code ↗</a></td></tr>
+<tr><td align="center">2</td><td><a href="https://leetcode.com/problems/largest-number/">179. Largest Number ↗</a></td><td><kbd>🟠 LeetCode</kbd></td><td align="center"><kbd>🟡 Medium</kbd></td><td><kbd>☕ Java</kbd></td><td>02 Jan 2027</td><td><a href="LeetCode/0179-largest-number/0179-largest-number.java">View code ↗</a></td></tr>
+<tr><td align="center">3</td><td><a href="https://leetcode.com/problems/first-bad-version/">first bad version ↗</a></td><td><kbd>🟠 LeetCode</kbd></td><td align="center"><kbd>⚪ Unknown</kbd></td><td><kbd>☕ Java</kbd></td><td>02 Jan 2027</td><td><a href="LeetCode/first-bad-version/first-bad-version.java">View code ↗</a></td></tr>
 </table>
 
 ---
 
-<h3>📚 Solved Problems Catalog <code>2 Problems</code></h3>
+<h3>📚 Solved Problems Catalog <code>3 Problems</code></h3>
 
 <p>Explore my coding solutions across platforms, languages and difficulty levels.</p>
 
@@ -132,6 +133,23 @@ Next milestone: **10 problems** — 8 remaining.
 
 <details>
 <summary align="center">Browse by difficulty</summary>
+
+<div align="center">
+<table align="center">
+<tr><td align="center">
+
+<details>
+<summary align="center">🟢 Easy (1)</summary>
+
+| Solution | Platform |
+| :--- | :---: |
+| [1796. Second Largest Digit in a String](LeetCode/1796-second-largest-digit-in-a-string/1796-second-largest-digit-in-a-string.java) | LeetCode |
+
+</details>
+
+</td></tr>
+</table>
+</div>
 
 <div align="center">
 <table align="center">
@@ -168,10 +186,11 @@ Next milestone: **10 problems** — 8 remaining.
 <tr><td align="center">
 
 <details>
-<summary align="center">☕ Java (2)</summary>
+<summary align="center">☕ Java (3)</summary>
 
 | Solution | Platform |
 | :--- | :---: |
+| [1796. Second Largest Digit in a String](LeetCode/1796-second-largest-digit-in-a-string/1796-second-largest-digit-in-a-string.java) | LeetCode |
 | [179. Largest Number](LeetCode/0179-largest-number/0179-largest-number.java) | LeetCode |
 | [first bad version](LeetCode/first-bad-version/first-bad-version.java) | LeetCode |
 
@@ -202,6 +221,7 @@ Next milestone: **10 problems** — 8 remaining.
 
 | Problem | Solution |
 | --- | --- |
+| [1796. 1796. Second Largest Digit in a String](https://leetcode.com/problems/second-largest-digit-in-a-string/) | [Java](LeetCode/1796-second-largest-digit-in-a-string/1796-second-largest-digit-in-a-string.java) |
 | [179. 179. Largest Number](https://leetcode.com/problems/largest-number/) | [Java](LeetCode/0179-largest-number/0179-largest-number.java) |
 | [first bad version](https://leetcode.com/problems/first-bad-version/) | [Java](LeetCode/first-bad-version/first-bad-version.java) |
 
@@ -241,7 +261,7 @@ No solved problems recorded for this platform yet. Browse the [HackerRank direct
 <tr><td align="center">
 
 <details>
-<summary align="center">View All 2 Solved Problems</summary>
+<summary align="center">View All 3 Solved Problems</summary>
 
 <table align="center">
 <tr>
@@ -249,8 +269,9 @@ No solved problems recorded for this platform yet. Browse the [HackerRank direct
 
 | # | Problem | Platform | Difficulty | Language | Solved on | Solution | Tags |
 | ---: | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [179. Largest Number](https://leetcode.com/problems/largest-number/) | LeetCode | <kbd>🟡 Medium</kbd> | Java | 02 Jan 2027 | [Java](LeetCode/0179-largest-number/0179-largest-number.java) | — |
-| 2 | [first bad version](https://leetcode.com/problems/first-bad-version/) | LeetCode | <kbd>⚪ Unknown</kbd> | Java | 02 Jan 2027 | [Java](LeetCode/first-bad-version/first-bad-version.java) | — |
+| 1 | [1796. Second Largest Digit in a String](https://leetcode.com/problems/second-largest-digit-in-a-string/) | LeetCode | <kbd>🟢 Easy</kbd> | Java | 02 Jan 2027 | [Java](LeetCode/1796-second-largest-digit-in-a-string/1796-second-largest-digit-in-a-string.java) | — |
+| 2 | [179. Largest Number](https://leetcode.com/problems/largest-number/) | LeetCode | <kbd>🟡 Medium</kbd> | Java | 02 Jan 2027 | [Java](LeetCode/0179-largest-number/0179-largest-number.java) | — |
+| 3 | [first bad version](https://leetcode.com/problems/first-bad-version/) | LeetCode | <kbd>⚪ Unknown</kbd> | Java | 02 Jan 2027 | [Java](LeetCode/first-bad-version/first-bad-version.java) | — |
 
 </td>
 </tr>
